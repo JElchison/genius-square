@@ -1,4 +1,4 @@
-# 24
+# The Genius Square
 Solver for The Happy Puzzle Company game "The Genius Square"
 
 ## Example Usage
